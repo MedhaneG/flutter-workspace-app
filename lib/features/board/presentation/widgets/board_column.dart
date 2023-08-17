@@ -41,3 +41,4 @@ class BoardColumn extends StatelessWidget {
     );
   }
 }
+
