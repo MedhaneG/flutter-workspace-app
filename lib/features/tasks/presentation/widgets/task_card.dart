@@ -51,3 +51,4 @@ class TaskCard extends StatelessWidget {
     return '\${date.month}/\${date.day}';
   }
 }
+
