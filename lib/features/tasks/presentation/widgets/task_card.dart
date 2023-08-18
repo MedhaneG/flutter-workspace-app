@@ -52,3 +52,5 @@ class TaskCard extends StatelessWidget {
   }
 }
 
+
+// Haptic feedback
