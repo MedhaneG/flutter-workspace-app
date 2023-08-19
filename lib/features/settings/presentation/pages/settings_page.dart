@@ -45,3 +45,4 @@ class SettingsPage extends StatelessWidget {
     return ListTile(leading: Icon(icon), title: Text(title), subtitle: subtitle.isNotEmpty ? Text(subtitle) : null, trailing: const Icon(Icons.chevron_right, size: 18));
   }
 }
+
