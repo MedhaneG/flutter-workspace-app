@@ -18,3 +18,4 @@ class NoteCubit extends Cubit<List<NoteEntity>> {
   void deleteNote(String id) => emit(state.where((n) => n.id != id).toList());
   void togglePin(String id) => emit(state.map((n) => n.id == id ? n.copyWith(isPinned: !n.isPinned) : n).toList());
 }
+
