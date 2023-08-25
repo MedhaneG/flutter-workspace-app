@@ -54,3 +54,4 @@ class TaskEntity extends Equatable {
   @override
   List<Object?> get props => [id, title, status, priority, dueDate, isArchived];
 }
+
