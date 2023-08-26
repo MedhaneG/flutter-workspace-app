@@ -21,3 +21,4 @@ class LocalStorageService {
   Future<void> remove(String key) => _prefs.remove(key);
   Future<void> clear() => _prefs.clear();
 }
+
