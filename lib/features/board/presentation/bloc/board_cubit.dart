@@ -26,3 +26,4 @@ class BoardCubit extends Cubit<BoardState> {
     emit(BoardState(columns: [...state.columns, BoardColumn(id: DateTime.now().millisecondsSinceEpoch.toString(), title: title, order: state.columns.length)]));
   }
 }
+
